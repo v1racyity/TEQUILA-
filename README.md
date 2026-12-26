@@ -1,0 +1,38 @@
+# PROJECT VICE
+
+**VICE Core 0.1 — iOS feasibility research prototype**
+
+PROJECT VICE is an experimental, local-first research project exploring what a native iPhone application can measure and render using Apple's public iOS APIs.
+
+> This is not a GTA VI port or Xbox emulator. It does not include game files, console firmware, protected assets, or DRM circumvention.
+
+## Initial goals
+
+- Report basic iPhone/iOS runtime capabilities.
+- Detect whether a Metal device is available.
+- Establish a clean Swift package for reusable research code.
+- Keep experiments local; no cloud game streaming.
+- Document platform and performance limits honestly.
+
+## Current status
+
+**Stage 0 — source foundation.** This is not yet an installable iPhone app.
+
+## Device reality
+
+An iPhone 15 uses an A16-class mobile chip and has different hardware, memory, graphics APIs, and operating-system constraints from an Xbox Series X|S. Running a modern Xbox game would require rights-holder authorization, access to the game's source/build pipeline, and extensive engineering. This repository does not provide that capability.
+
+## Layout
+
+- `Sources/ViceCore/` — public-API capability report.
+- `Tests/ViceCoreTests/` — unit tests.
+
+## Build
+
+On a Mac with Xcode / Swift Package Manager:
+
+```sh
+swift test
+```
+
+Building, signing, and installing an iOS app requires an Apple development environment and appropriate signing.
