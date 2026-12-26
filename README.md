@@ -36,3 +36,9 @@ swift test
 ```
 
 Building, signing, and installing an iOS app requires an Apple development environment and appropriate signing.
+
+## VICE Graphics 0.2
+
+`Sources/ViceCore/VICEGraphicsViewController.swift` contains an iOS-only MetalKit view controller. Add `VICEGraphicsViewController` to an iOS app target and present it to run a local animated triangle test. The renderer uses Apple's public Metal API and does not load external game assets.
+
+This source file is conditionally compiled only when UIKit and MetalKit are available. The Swift package remains a reusable core; an actual iOS app target, Xcode build, signing, and on-device testing are still required.
