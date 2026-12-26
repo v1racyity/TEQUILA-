@@ -42,3 +42,12 @@ Building, signing, and installing an iOS app requires an Apple development envir
 `Sources/ViceCore/VICEGraphicsViewController.swift` contains an iOS-only MetalKit view controller. Add `VICEGraphicsViewController` to an iOS app target and present it to run a local animated triangle test. The renderer uses Apple's public Metal API and does not load external game assets.
 
 This source file is conditionally compiled only when UIKit and MetalKit are available. The Swift package remains a reusable core; an actual iOS app target, Xcode build, signing, and on-device testing are still required.
+
+## VICE iOS example app
+
+Starter SwiftUI sources are in `Examples/iOS/`:
+
+- `VICEApp.swift` — app entry point.
+- `VICEHomeView.swift` — launch screen and Metal test navigation.
+
+These are source files for an Xcode iOS app target, not a complete signed Xcode project. To run on iPhone, create an iOS App project in Xcode on a Mac, add the files under `Sources/ViceCore/` and `Examples/iOS/` to the app target, set the deployment target to iOS 17 or later, then build and sign with your Apple developer account. The Swift package alone cannot be installed as an app.
